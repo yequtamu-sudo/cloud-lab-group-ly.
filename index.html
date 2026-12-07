@@ -1,1 +1,286 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cloud Computing Lab - Group 01</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            color: #263445;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #12345a;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #dbeafe;
+        }
+
+        nav {
+            background-color: #1e4976;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #93c5fd;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #12345a;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 8px;
+        }
+
+        ul, ol {
+            margin-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .info {
+            background-color: #eaf2ff;
+            padding: 15px;
+            border-left: 5px solid #2563eb;
+            margin-top: 12px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #12345a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            main {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>Cloud Computing Practical Lab</h1>
+        <p>Wachemo University</p>
+        <p>College of Engineering and Technology</p>
+        <p>Department of Software Engineering</p>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#team">Team</a>
+        <a href="#storage">Cloud Storage</a>
+        <a href="#cloudsim">CloudSim</a>
+    </nav>
+
+    <main>
+
+        <!-- About the Project -->
+        <section id="about">
+            <h2>About This Project</h2>
+
+            <p>
+                This website is developed as part of the practical
+                laboratory assignment for SEng7232 Fundamentals
+                of Cloud Computing.
+            </p>
+
+            <div class="info">
+                <p><strong>Course Code:</strong> SEng7232</p>
+
+                <p><strong>Course Title:</strong>
+                    Fundamentals of Cloud Computing
+                </p>
+
+                <p><strong>Academic Year:</strong> 2025/2026</p>
+
+                <p><strong>University:</strong> Wachemo University</p>
+
+                <p><strong>Department:</strong>
+                    Software Engineering
+                </p>
+
+                <p><strong>Project:</strong>
+                    Website Hosting, Storage-as-a-Service,
+                    and CloudSim
+                </p>
+            </div>
+        </section>
+
+        <!-- Group Members -->
+        <section id="team">
+            <h2>Group Members</h2>
+
+            <p>
+                Our group members participating in this
+                practical assignment:
+            </p>
+
+            <ul>
+                <li>
+                    Lidiya Temesigen - ID: 1600631
+                </li>
+
+                <li>
+                    Yaikob Tamrat - ID: 1600387
+                </li>
+            </ul>
+        </section>
+
+        <!-- Cloud Storage Services -->
+        <section id="storage">
+            <h2>Cloud Storage Services</h2>
+
+            <p>
+                This laboratory demonstrates Storage-as-a-Service
+                by uploading and sharing common test files using
+                five cloud storage providers.
+            </p>
+
+            <ol>
+                <li>Google Drive</li>
+                <li>Microsoft OneDrive</li>
+                <li>Dropbox</li>
+                <li>Box</li>
+                <li>MEGA</li>
+            </ol>
+
+            <div class="info">
+                <strong>Lab Objective:</strong>
+
+                <p>
+                    To understand cloud file storage, uploading,
+                    sharing permissions, and secure read-only access.
+                </p>
+            </div>
+        </section>
+
+        <!-- CloudSim -->
+        <section id="cloudsim">
+            <h2>CloudSim Simulation</h2>
+
+            <p>
+                CloudSim is a simulation framework used to model
+                and test cloud computing environments.
+                In this laboratory, CloudSim is used to simulate
+                datacenters, hosts, virtual machines (VMs),
+                and cloudlets.
+            </p>
+
+            <div class="info">
+                <strong>Lab Objective:</strong>
+
+                <p>
+                    To understand cloud resource allocation,
+                    virtual machine management, and task execution
+                    through simulation.
+                </p>
+            </div>
+        </section>
+
+        <!-- Project Objectives -->
+        <section>
+            <h2>Project Objectives</h2>
+
+            <ul>
+                <li>
+                    Deploy a static website using GitHub Pages.
+                </li>
+
+                <li>
+                    Demonstrate cloud storage services.
+                </li>
+
+                <li>
+                    Apply safe cloud file-sharing practices.
+                </li>
+
+                <li>
+                    Build and run a CloudSim simulation.
+                </li>
+
+                <li>
+                    Understand fundamental cloud computing concepts.
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Website Footer -->
+    <footer>
+        <p>SEng7232 - Fundamentals of Cloud Computing</p>
+
+        <p>
+            Wachemo University |
+            Department of Software Engineering
+        </p>
+
+        <p>Academic Year 2025/2026</p>
+
+        <p>Cloud Computing Practical Lab - Group 01</p>
+    </footer>
+
+</body>
+</html>
